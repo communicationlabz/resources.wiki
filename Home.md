@@ -1,7 +1,7 @@
 # [everythingdisc](https://communicationlabz.com/)
 ## Unlock Your Team’s Potential - [Workshops](https://communicationlabz.com/disc-workshops) | [Facilitation](https://communicationlabz.com/facilitation/)| [Focus Groups](https://communicationlabz.com/focus-groups/)
 
-Communication Labz is a premier provider of customized training, coaching, and organizational development solutions designed to transform workplace culture and enhance team performance. We specialize in leveraging a trusted and validated personality assessment, [Everything DiSC](https://communicationlabz.com/what-is-disc/), to help individuals and teams improve communication, resolve conflict, and build more effective working relationships.
+Communication Labz is a premier provider of customized training, coaching, and organizational development solutions designed to transform workplace culture and enhance team performance. We specialize in leveraging a trusted and validated personality assessment, Everything DiSC, to help individuals and teams improve communication, resolve conflict, and build more effective working relationships.
 
 Our core services are built around the powerful insights of the Everything DiSC model. We offer a comprehensive suite of programs, including live and virtual workshops, one-on-one coaching, and team-building retreats. Our expert-led sessions empower employees to understand their own behavioral styles and adapt their communication to work more effectively with others. Whether you're a leader looking to inspire your team or a team member aiming for better collaboration, our solutions are tailored to meet your unique needs.
 
